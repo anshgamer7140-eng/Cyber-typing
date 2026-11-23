@@ -723,4 +723,17 @@ function loop(timestamp) {
 
   if (flashAlpha > 0) {
     ctx.fillStyle = `rgba(255, 220, 100
+    , ${flashAlpha})`;
+    ctx.fillRect(0, 0, width, height);
+    flashAlpha -= 0.05;
+  }
+
+  requestAnimationFrame(loop);
+}
+
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
+
 
